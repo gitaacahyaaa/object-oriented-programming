@@ -1,0 +1,5 @@
+public class VIP extends Tiket implements Refundable {
+    public VIP(Pembeli p, Kursi k) { super(p, k); }
+    @Override public double hargaDasar() { return 500000; }
+    @Override public double hitungRefund(int h) { return getDibayar() * (h >= 7 ? 0.8 : h >= 3 ? 0.5 : 0); }
+}
