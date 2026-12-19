@@ -4,8 +4,6 @@ Repository ini berisi kumpulan program penyelesaian studi kasus **Object-Oriente
 
 Terdapat dua kelompok latihan, yaitu **SOAL 1** dan **SOAL 2**, dengan total 20 studi kasus. Setiap studi kasus dibuat dalam folder terpisah dan memiliki class `Main` sebagai titik awal program.
 
-> **Catatan:** Deskripsi soal di bawah merupakan ringkasan kebutuhan dan fitur yang dikenali dari implementasi source code Java, bukan kutipan soal asli dari dosen.
-
 ---
 
 ## 📌 Daftar Isi
