@@ -1,434 +1,137 @@
-# 📚 KUMPULAN-SOAL-OOP
+<div align="center">
 
-Repository ini berisi kumpulan program penyelesaian studi kasus **Object-Oriented Programming (OOP)** menggunakan bahasa pemrograman **Java**.
+# 📚 KUMPULAN SOAL OOP
 
-Terdapat dua kelompok latihan, yaitu **SOAL 1** dan **SOAL 2**, dengan total 20 studi kasus. Setiap studi kasus dibuat dalam folder terpisah dan memiliki class `Main` sebagai titik awal program.
+### *Learn the concepts, understand the logic, and practice through code.*
+
+Kumpulan penyelesaian **20 studi kasus Object-Oriented Programming (OOP)** menggunakan **Java**, mulai dari sistem akademik sampai manajemen gudang pendingin.
+
+<br />
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![OOP](https://img.shields.io/badge/Paradigm-OOP-9B59B6?style=for-the-badge)
+![Studi Kasus](https://img.shields.io/badge/Studi_Kasus-20-2ECC71?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 
 ## 📌 Daftar Isi
 
 - [Tentang Repository](#-tentang-repository)
-- [Teknologi](#-teknologi)
-- [Konsep OOP](#-konsep-oop-yang-dilatih)
-- [SOAL 1](#-soal-1)
-- [SOAL 2](#-soal-2)
+- [Konsep OOP yang Dilatih](#-konsep-oop-yang-dilatih)
+- [SOAL 1: Sistem Sekolah](#-soal-1--sistem-sekolah)
+- [SOAL 2: Layanan & Bisnis](#-soal-2--layanan--bisnis)
 - [Struktur Folder](#-struktur-folder)
-- [Cara Menjalankan Program](#-cara-menjalankan-program)
+- [Cara Menjalankan](#️-cara-menjalankan)
+- [Catatan](#-catatan)
 
 ## 🎯 Tentang Repository
 
-Repository ini dibuat sebagai dokumentasi pengerjaan latihan OOP. Setiap program mengangkat simulasi sistem sederhana, seperti pengelolaan akademik, pembayaran, perpustakaan, transaksi, penyewaan, layanan, hingga manajemen inventaris.
+Repository ini mendokumentasikan pengerjaan latihan OOP. Setiap studi kasus mensimulasikan sistem sederhana, seperti akademik, pembayaran, perpustakaan, penyewaan, hingga inventaris. Setiap program ada di folder sendiri dan dijalankan lewat class `Main` sebagai titik awal.
 
-Program-program menggunakan class, object, inheritance, encapsulation, polymorphism, abstract class, dan interface sesuai kebutuhan masing-masing studi kasus.
-
-## 🛠️ Teknologi
-
-- **Java** — Bahasa pemrograman.
-- **JDK (Java Development Kit)** — Untuk mengompilasi dan menjalankan program.
-- **Visual Studio Code** — Editor kode yang digunakan.
+| | |
+|---|---|
+| **Bahasa** | Java |
+| **Tools** | JDK, Visual Studio Code |
+| **Jenis Program** | Berbasis terminal / console |
+| **Total** | 2 kelompok soal × 10 studi kasus = **20 program** |
 
 ## 🧩 Konsep OOP yang Dilatih
 
 | Konsep | Keterangan |
 |---|---|
-| Class & Object | Membuat cetak biru dan objek dari suatu entitas. |
-| Encapsulation | Mengatur akses atribut dan method pada class. |
-| Inheritance | Mewariskan atribut dan perilaku dari class induk ke class turunan. |
-| Polymorphism | Memungkinkan objek turunan diperlakukan melalui tipe induknya. |
-| Abstraction | Menyusun class abstrak untuk mendefinisikan perilaku umum. |
-| Interface | Menentukan kemampuan atau kontrak yang harus diterapkan class. |
-| Method Overriding | Menyesuaikan implementasi method dari class induk. |
+| 🏗️ **Class & Object** | Membuat cetak biru dan objek dari suatu entitas |
+| 🔒 **Encapsulation** | Mengatur akses atribut dan method pada class |
+| 🧬 **Inheritance** | Mewariskan atribut dan perilaku dari class induk ke turunan |
+| 🎭 **Polymorphism** | Memperlakukan objek turunan melalui tipe induknya |
+| 🎨 **Abstraction** | Menyusun abstract class untuk perilaku umum |
+| 📜 **Interface** | Menentukan kontrak kemampuan yang harus diterapkan class |
+| ♻️ **Method Overriding** | Menyesuaikan implementasi method dari class induk |
 
 ---
 
-# 📘 SOAL 1
+## 📘 SOAL 1 — Sistem Sekolah
 
-Berisi 10 studi kasus yang berfokus pada pengelolaan sistem sederhana di lingkungan sekolah.
+10 studi kasus yang berfokus pada pengelolaan sistem sederhana di lingkungan sekolah.
 
-## 1. Studi01 — Akademik
+| # | Studi Kasus | Gambaran Singkat | Abstract Class | Interface |
+|:-:|---|---|---|---|
+| 01 | 🎓 **Akademik** | Data siswa reguler dan unggulan, nilai tugas, UTS, UAS, serta laporan akademik | `Siswa` | `DapatDinilai` |
+| 02 | 💰 **Pembayaran SPP** | Tagihan SPP, praktikum, dan kegiatan, pembayaran satuan atau pelunasan | `Tagihan` | `DapatDibayar` |
+| 03 | 📖 **Perpustakaan** | Buku pelajaran, novel, dan referensi, peminjaman, pengembalian, dan laporan | `Buku` | `DapatDipinjam` |
+| 04 | ⚽ **Ekstrakurikuler** | Pendaftaran dan pembatalan kegiatan olahraga, seni, dan akademik dengan kapasitas | `Ekstrakurikuler` | `DapatMendaftar` |
+| 05 | 🍱 **Kantin** | Produk makanan dan minuman, stok, transaksi, diskon, serta produk terlaris | `Produk` | `DapatDidiskon` |
+| 06 | 🧪 **Laboratorium** | Jadwal penggunaan lab, cek bentrok, kapasitas, dan biaya | `JadwalPenggunaan` | `DapatDijadwalkan` |
+| 07 | 📝 **Ujian Online** | Soal pilihan ganda dan esai, penilaian, dan peringkat peserta | `Soal` | `DapatDinilai` |
+| 08 | 🔧 **Inventaris** | Peminjaman dan pengembalian peralatan elektronik dan praktikum | `Peralatan` | `DapatDipinjam` |
+| 09 | 🚌 **Antar Jemput** | Pendaftaran siswa ke mobil antar jemput dan bus sekolah | `Kendaraan` | `DapatMengangkut` |
+| 10 | 🏅 **Beasiswa** | Seleksi beasiswa akademik, nonakademik, dan ekonomi berdasarkan kuota | `CalonPenerima` | `DapatDiseleksi` |
 
-**Folder:** `SOAL 1/Studi01_Akademik/`
+<details>
+<summary><b>📋 Lihat kebutuhan program SOAL 1</b></summary>
 
-**Gambaran Soal:**
+<br />
 
-Buat program pengelolaan data akademik siswa yang dapat membedakan siswa reguler dan siswa unggulan. Sistem menyimpan identitas siswa dan nilai, kemudian menyediakan laporan akademik.
+- **Studi01 Akademik:** NIS, nama, kelas, nilai tugas/UTS/UAS. Siswa unggulan punya nilai proyek tambahan. NIS ganda ditolak.
+- **Studi02 Pembayaran SPP:** Cari tagihan belum lunas berdasarkan nama siswa, bayar per kode atau lunasi semua, hitung bulan dan tanggal pembayaran.
+- **Studi03 Perpustakaan:** Cek data anggota dan ketersediaan buku, tampilkan laporan transaksi.
+- **Studi04 Ekstrakurikuler:** Kelola kapasitas peserta, daftar dan batalkan pendaftaran, tampilkan laporan.
+- **Studi05 Kantin:** Beli berdasarkan kode produk, cek stok, hitung total dan diskon, tambah stok, tampilkan omzet.
+- **Studi06 Laboratorium:** Bedakan jadwal praktikum dan pembelajaran, cek kapasitas peserta dan jumlah komputer, cek bentrok, hitung total biaya.
+- **Studi07 Ujian Online:** Cek NIS ganda, cegah peserta ujian lebih dari sekali, nilai jawaban, tampilkan peringkat.
+- **Studi08 Inventaris:** Cek identitas peminjam dan kode barang, perhatikan kondisi dan ketersediaan, tampilkan laporan.
+- **Studi09 Antar Jemput:** Cek kapasitas dan kesesuaian data, hapus siswa dari daftar penumpang, tampilkan laporan.
+- **Studi10 Beasiswa:** Input nilai rapor, prestasi, atau jumlah tanggungan sesuai kategori, cek NIS ganda, seleksi berdasarkan kuota.
 
-**Kebutuhan Program:**
-- Menyimpan NIS, nama, kelas, nilai tugas, UTS, dan UAS.
-- Membedakan jenis siswa reguler dan unggulan.
-- Siswa unggulan memiliki nilai proyek tambahan.
-- Menambahkan data siswa dan menolak NIS yang sudah digunakan.
-- Menampilkan laporan nilai siswa.
-
-**Konsep OOP:** Abstract class `Siswa`, inheritance, interface `DapatDinilai`, dan polymorphism.
-
-## 2. Studi02 — Pembayaran SPP
-
-**Folder:** `SOAL 1/Studi02_PembayaranSPP/`
-
-**Gambaran Soal:**
-
-Buat sistem keuangan sekolah untuk mengelola berbagai jenis tagihan siswa dan mencatat pembayaran.
-
-**Kebutuhan Program:**
-- Mengelola tagihan SPP, praktikum, dan kegiatan.
-- Menampilkan daftar tagihan dan laporan pembayaran.
-- Mencari tagihan yang belum lunas berdasarkan nama siswa.
-- Membayar satu tagihan berdasarkan kode atau melunasi seluruh tagihan.
-- Memperhitungkan bulan dan tanggal pembayaran.
-
-**Konsep OOP:** Abstract class `Tagihan`, inheritance, interface `DapatDibayar`, dan pengelolaan transaksi.
-
-## 3. Studi03 — Perpustakaan
-
-**Folder:** `SOAL 1/Studi03_Perpustakaan/`
-
-**Gambaran Soal:**
-
-Buat program perpustakaan untuk mengelola koleksi buku, anggota, serta transaksi peminjaman dan pengembalian.
-
-**Kebutuhan Program:**
-- Mengelola buku pelajaran, novel, dan buku referensi.
-- Menyimpan data anggota perpustakaan.
-- Menampilkan daftar buku.
-- Melakukan peminjaman dan pengembalian buku.
-- Memeriksa data anggota dan ketersediaan buku.
-- Menampilkan laporan transaksi.
-
-**Konsep OOP:** Abstract class `Buku`, inheritance, interface `DapatDipinjam`, dan class transaksi.
-
-## 4. Studi04 — Ekstrakurikuler
-
-**Folder:** `SOAL 1/Studi04_Ekstrakurikuler/`
-
-**Gambaran Soal:**
-
-Buat sistem pengelolaan kegiatan ekstrakurikuler sekolah yang memungkinkan siswa mendaftar dan membatalkan pendaftaran kegiatan.
-
-**Kebutuhan Program:**
-- Mengelola ekstrakurikuler olahraga, seni, dan akademik.
-- Menyimpan data siswa.
-- Menampilkan informasi ekstrakurikuler.
-- Mendaftarkan siswa ke kegiatan tertentu.
-- Membatalkan pendaftaran.
-- Mengelola kapasitas peserta dan menampilkan laporan.
-
-**Konsep OOP:** Abstract class `Ekstrakurikuler`, inheritance, interface `DapatMendaftar`, dan relasi antarkelas.
-
-## 5. Studi05 — Kantin
-
-**Folder:** `SOAL 1/Studi05_Kantin/`
-
-**Gambaran Soal:**
-
-Buat program transaksi kantin sekolah untuk mengelola produk makanan dan minuman, stok, serta pembelian.
-
-**Kebutuhan Program:**
-- Mengelola produk makanan dan minuman.
-- Menampilkan daftar produk dan harga.
-- Melakukan transaksi pembelian berdasarkan kode produk.
-- Memeriksa ketersediaan stok.
-- Menghitung total pembayaran dan diskon.
-- Menambah stok produk.
-- Menampilkan produk terlaris dan omzet.
-
-**Konsep OOP:** Abstract class `Produk`, inheritance, interface `DapatDidiskon`, dan pengelolaan transaksi.
-
-## 6. Studi06 — Laboratorium
-
-**Folder:** `SOAL 1/Studi06_Laboratorium/`
-
-**Gambaran Soal:**
-
-Buat sistem penjadwalan penggunaan laboratorium sekolah untuk kegiatan praktikum dan pembelajaran.
-
-**Kebutuhan Program:**
-- Mengelola data laboratorium dan guru.
-- Menampilkan informasi laboratorium dan guru.
-- Mengajukan jadwal penggunaan laboratorium.
-- Membedakan jadwal praktikum dan pembelajaran.
-- Memeriksa kapasitas peserta dan jumlah komputer.
-- Memeriksa bentrokan jadwal.
-- Menghitung total biaya penggunaan.
-
-**Konsep OOP:** Abstract class `JadwalPenggunaan`, inheritance, interface `DapatDijadwalkan`, dan validasi data.
-
-## 7. Studi07 — Ujian Online
-
-**Folder:** `SOAL 1/Studi07_UjianOnline/`
-
-**Gambaran Soal:**
-
-Buat sistem ujian online sederhana yang mengelola peserta, soal pilihan ganda, soal esai, penilaian, dan peringkat.
-
-**Kebutuhan Program:**
-- Mengelola soal pilihan ganda dan esai.
-- Menyimpan data peserta ujian.
-- Menambahkan peserta dan memeriksa NIS ganda.
-- Melaksanakan ujian untuk peserta.
-- Mencegah peserta mengikuti ujian lebih dari satu kali.
-- Menilai jawaban dan menampilkan peringkat.
-
-**Konsep OOP:** Abstract class `Soal`, inheritance, interface `DapatDinilai`, dan polymorphism.
-
-## 8. Studi08 — Inventaris
-
-**Folder:** `SOAL 1/Studi08_Inventaris/`
-
-**Gambaran Soal:**
-
-Buat sistem inventaris sekolah untuk mengelola peralatan elektronik dan peralatan praktikum yang dapat dipinjam oleh guru atau siswa.
-
-**Kebutuhan Program:**
-- Mengelola data peralatan elektronik dan praktikum.
-- Menyimpan data peminjam.
-- Melakukan peminjaman dan pengembalian barang.
-- Memeriksa identitas peminjam dan kode barang.
-- Memperhatikan kondisi dan ketersediaan barang.
-- Menampilkan laporan inventaris dan peminjaman.
-
-**Konsep OOP:** Abstract class `Peralatan`, inheritance, interface `DapatDipinjam`, dan class `Pinjaman`.
-
-## 9. Studi09 — Antar Jemput
-
-**Folder:** `SOAL 1/Studi09_AntarJemput/`
-
-**Gambaran Soal:**
-
-Buat sistem transportasi antar jemput siswa yang mengelola kendaraan dan pendaftaran penumpang.
-
-**Kebutuhan Program:**
-- Mengelola kendaraan mobil antar jemput dan bus sekolah.
-- Menyimpan data siswa.
-- Menampilkan informasi kendaraan.
-- Mendaftarkan siswa ke kendaraan.
-- Menghapus siswa dari daftar penumpang.
-- Memeriksa kapasitas dan kesesuaian data.
-- Menampilkan laporan transportasi.
-
-**Konsep OOP:** Abstract class `Kendaraan`, inheritance, interface `DapatMengangkut`, dan polymorphism.
-
-## 10. Studi10 — Beasiswa
-
-**Folder:** `SOAL 1/Studi10_Beasiswa/`
-
-**Gambaran Soal:**
-
-Buat program seleksi calon penerima beasiswa berdasarkan kategori akademik, nonakademik, dan ekonomi.
-
-**Kebutuhan Program:**
-- Mengelola data calon penerima beasiswa.
-- Membedakan beasiswa akademik, nonakademik, dan ekonomi.
-- Menyimpan penghasilan orang tua dan data pendukung.
-- Memasukkan nilai rapor, prestasi, atau jumlah tanggungan sesuai kategori.
-- Menambahkan calon penerima dan memeriksa NIS ganda.
-- Melakukan seleksi berdasarkan kuota.
-
-**Konsep OOP:** Abstract class `CalonPenerima`, inheritance, interface `DapatDiseleksi`, dan polymorphism.
+</details>
 
 ---
 
-# 📗 SOAL 2
+## 📗 SOAL 2 — Layanan & Bisnis
 
-Berisi 10 studi kasus lanjutan dengan tema layanan dan pengelolaan bisnis.
+10 studi kasus lanjutan dengan tema layanan dan pengelolaan bisnis.
 
-## 1. Penyewaan Kendaraan
+| # | Studi Kasus | Gambaran Singkat | Abstract Class | Interface |
+|:-:|---|---|---|---|
+| 01 | 🚗 **Penyewaan Kendaraan** | Sewa mobil dan motor, biaya sewa, premi asuransi, pengembalian, dan pendapatan | `Kendaraan` | `Asuransi` |
+| 02 | 🖨️ **Percetakan** | Pesanan dokumen dan spanduk, antrean prioritas ekspres, stok bahan, dan omzet | `Pesanan` | `Ekspres` |
+| 03 | 🏨 **Hotel** | Kamar standar dan suite, check-in dan check-out, layanan tambahan, pajak | `Kamar` | `LayananTambahan` |
+| 04 | 🏥 **Rumah Sakit** | Pasien rawat jalan dan inap, antrean sesuai kegawatan, kapasitas bangsal, penjamin | `Pasien` | `Penjamin` |
+| 05 | 🎬 **Perpustakaan** | Koleksi buku dan DVD, anggota mahasiswa dan dosen, peminjaman dan reservasi | `Koleksi`, `Anggota` | `Reservable` |
+| 06 | 📦 **Ekspedisi** | Pengiriman reguler dan kilat, kurir, biaya, asuransi, dan status paket | `Paket` | `Diasuransikan` |
+| 07 | 🛠️ **Bengkel** | Servis ringan dan berat, mekanik, sparepart, biaya, dan garansi | `Servis` | `Bergaransi` |
+| 08 | 🎤 **Reservasi Konser** | Tiket VIP, Regular, Promo, kursi bersebelahan, early bird, pembatalan dan refund | `Tiket` | `Refundable` |
+| 09 | 🎒 **Lembaga Kursus** | Kelas teori dan praktik, saldo peserta, antrean kelas, nilai, dan kelulusan | `Kelas` | `Bersertifikat` |
+| 10 | ❄️ **Gudang Pendingin** | Rak beku dan segar, kapasitas, kedaluwarsa, barang keluar, dan biaya penyimpanan | `Barang` | `Diperiksa` |
 
-**Folder:** `SOAL 2/Soal01_PenyewaanKendaraan/`
+<details>
+<summary><b>📋 Lihat kebutuhan program SOAL 2</b></summary>
 
-**Gambaran Soal:**
+<br />
 
-Buat sistem penyewaan kendaraan yang mengelola mobil dan motor, status ketersediaan, biaya sewa, serta transaksi penyewaan.
+- **Soal01 Penyewaan Kendaraan:** Nomor plat, tarif harian, jumlah kursi (mobil) dan kapasitas CC (motor), tampilkan kendaraan tersedia, hitung biaya sewa dan premi, tampilkan jumlah transaksi dan pendapatan.
+- **Soal02 Percetakan:** Stok kertas dan bahan spanduk, atur halaman, salinan, warna, bolak-balik, dan ekspres, cek stok sebelum proses, tampilkan sisa stok dan omzet.
+- **Soal03 Hotel:** Tarif per malam, data tamu, lama menginap, layanan tambahan untuk suite, hitung kamar, layanan, pajak, dan total, laporan kamar terisi dan pendapatan.
+- **Soal04 Rumah Sakit:** Nomor rekam medis, usia, tingkat kegawatan, biaya obat, kelas dan lama rawat inap, BPJS atau bayar mandiri, pemulangan, laporan pembayaran.
+- **Soal05 Perpustakaan:** Cek ketersediaan dan aturan peminjaman, pengembalian, informasi koleksi.
+- **Soal06 Ekspedisi:** Data paket dan kurir, biaya sesuai ketentuan layanan, asuransi pada layanan tertentu, status paket.
+- **Soal07 Bengkel:** Data mekanik dan sparepart, catat pekerjaan servis, biaya layanan dan suku cadang, garansi pada servis tertentu.
+- **Soal08 Reservasi Konser:** Venue dan status kursi, batas jumlah tiket, diskon early bird, refund sesuai ketentuan, tampilkan tiket aktif dan pendapatan bersih.
+- **Soal09 Lembaga Kursus:** Cek saldo, kapasitas, dan prasyarat, antrean saat kelas penuh, nilai praktikum dan kehadiran, promosi peserta dari antrean.
+- **Soal10 Gudang Pendingin:** Berat dan tanggal kedaluwarsa, cek kapasitas rak, prioritaskan kedaluwarsa lebih awal, tampilkan laporan kapasitas rak.
 
-**Kebutuhan Program:**
-- Menambahkan kendaraan mobil dan motor.
-- Menyimpan nomor plat dan tarif harian.
-- Menambahkan jumlah kursi untuk mobil dan kapasitas CC untuk motor.
-- Menampilkan kendaraan yang tersedia.
-- Melakukan penyewaan berdasarkan lama sewa.
-- Menghitung biaya sewa dan premi asuransi untuk kendaraan yang memiliki fitur asuransi.
-- Memproses pengembalian kendaraan.
-- Menampilkan jumlah transaksi dan pendapatan.
-
-**Konsep OOP:** Abstract class `Kendaraan`, inheritance, interface `Asuransi`, dan polymorphism.
-
-## 2. Percetakan
-
-**Folder:** `SOAL 2/Soal02_Percetakan/`
-
-**Gambaran Soal:**
-
-Buat sistem pemesanan jasa percetakan untuk dokumen dan spanduk dengan pengelolaan antrean, stok bahan, dan biaya pesanan.
-
-**Kebutuhan Program:**
-- Mengelola stok kertas dan bahan spanduk.
-- Menerima pesanan dokumen dan spanduk.
-- Menyimpan kode pesanan dan nama pelanggan.
-- Mengatur jumlah halaman, salinan, warna, cetak bolak-balik, dan layanan ekspres untuk dokumen.
-- Mengatur ukuran dan jumlah spanduk.
-- Memproses pesanan dengan prioritas pesanan ekspres.
-- Memeriksa ketersediaan stok sebelum pesanan diproses.
-- Menghitung omzet dan menampilkan sisa stok.
-
-**Konsep OOP:** Abstract class `Pesanan`, inheritance, interface `Ekspres`, dan polymorphism.
-
-## 3. Hotel
-
-**Folder:** `SOAL 2/Soal03_Hotel/`
-
-**Gambaran Soal:**
-
-Buat sistem pengelolaan hotel yang menangani kamar standar dan suite, proses check-in, layanan tambahan, serta check-out.
-
-**Kebutuhan Program:**
-- Menambahkan kamar standar dan suite.
-- Menentukan tarif per malam.
-- Mengelola data tamu.
-- Melakukan check-in dan menentukan lama menginap.
-- Mencatat layanan tambahan untuk kamar suite.
-- Menghitung biaya kamar, layanan tambahan, pajak, dan total pembayaran.
-- Melakukan check-out.
-- Menampilkan laporan kamar terisi dan pendapatan.
-
-**Konsep OOP:** Abstract class `Kamar`, inheritance, interface `LayananTambahan`, dan polymorphism.
-
-## 4. Rumah Sakit
-
-**Folder:** `SOAL 2/Soal04_RumahSakit/`
-
-**Gambaran Soal:**
-
-Buat sistem administrasi rumah sakit untuk mengelola pasien rawat jalan dan rawat inap, antrean pelayanan, kapasitas bangsal, serta pembayaran.
-
-**Kebutuhan Program:**
-- Mengelola data pasien menggunakan nomor rekam medis.
-- Membedakan pasien rawat jalan dan rawat inap.
-- Menyimpan usia, tingkat kegawatan, dan biaya obat.
-- Mengelola kelas dan lama rawat inap.
-- Menggunakan penjamin BPJS atau pembayaran pasien.
-- Mengatur antrean berdasarkan tingkat kegawatan dan usia.
-- Memeriksa kapasitas bangsal.
-- Memproses pasien, pemulangan, dan laporan pembayaran.
-
-**Konsep OOP:** Abstract class `Pasien`, inheritance, interface `Penjamin`, serta polymorphism.
-
-## 5. Perpustakaan
-
-**Folder:** `SOAL 2/Soal05_Perpustakaan/`
-
-**Gambaran Soal:**
-
-Buat sistem perpustakaan yang mengelola koleksi buku dan DVD, anggota mahasiswa dan dosen, serta reservasi koleksi.
-
-**Kebutuhan Program:**
-- Mengelola koleksi buku dan DVD.
-- Membedakan anggota mahasiswa dan dosen.
-- Menyimpan data anggota dan koleksi.
-- Melakukan peminjaman atau reservasi buku.
-- Memeriksa ketersediaan koleksi dan aturan peminjaman.
-- Mengelola pengembalian serta informasi koleksi.
-
-**Konsep OOP:** Abstract class `Koleksi` dan `Anggota`, inheritance, interface `Reservable`, dan polymorphism.
-
-## 6. Ekspedisi
-
-**Folder:** `SOAL 2/Soal06_Ekspedisi/`
-
-**Gambaran Soal:**
-
-Buat sistem pengiriman paket yang membedakan layanan reguler dan kilat serta mengelola kurir dan biaya pengiriman.
-
-**Kebutuhan Program:**
-- Mengelola data paket dan kurir.
-- Membedakan pengiriman reguler dan kilat.
-- Menghitung biaya pengiriman berdasarkan ketentuan layanan.
-- Menerapkan fitur asuransi pada layanan tertentu.
-- Mengelola proses pengiriman dan status paket.
-
-**Konsep OOP:** Abstract class `Paket`, inheritance, interface `Diasuransikan`, dan polymorphism.
-
-## 7. Bengkel
-
-**Folder:** `SOAL 2/Soal07_Bengkel/`
-
-**Gambaran Soal:**
-
-Buat sistem manajemen bengkel untuk mengelola layanan servis ringan dan berat, mekanik, serta penggunaan suku cadang.
-
-**Kebutuhan Program:**
-- Mengelola data mekanik dan sparepart.
-- Membedakan servis ringan dan servis berat.
-- Mencatat pekerjaan servis.
-- Menghitung biaya layanan dan suku cadang.
-- Menerapkan garansi pada jenis servis tertentu.
-- Mengelola transaksi dan informasi servis.
-
-**Konsep OOP:** Abstract class `Servis`, inheritance, interface `Bergaransi`, dan polymorphism.
-
-## 8. Reservasi Konser
-
-**Folder:** `SOAL 2/Soal08_ReservasiKonser/`
-
-**Gambaran Soal:**
-
-Buat sistem reservasi tiket konser dengan kategori VIP, Regular, dan Promo, termasuk pemilihan kursi dan pembatalan tiket.
-
-**Kebutuhan Program:**
-- Mengelola venue dan status kursi.
-- Membedakan tiket VIP, Regular, dan Promo.
-- Memilih sejumlah kursi yang bersebelahan.
-- Mengelola data pembeli.
-- Membatasi jumlah tiket yang dapat dibeli.
-- Menghitung harga tiket dan diskon early bird.
-- Memproses pembatalan dan refund untuk jenis tiket yang memenuhi ketentuan.
-- Menampilkan jumlah tiket aktif dan pendapatan bersih.
-
-**Konsep OOP:** Abstract class `Tiket`, inheritance, interface `Refundable`, dan polymorphism.
-
-## 9. Lembaga Kursus
-
-**Folder:** `SOAL 2/Soal09_LembagaKursus/`
-
-**Gambaran Soal:**
-
-Buat sistem lembaga kursus yang mengelola kelas teori dan praktik, pendaftaran peserta, saldo, antrean kelas, serta hasil pembelajaran.
-
-**Kebutuhan Program:**
-- Mengelola kelas teori dan kelas praktik.
-- Menyimpan data peserta dan saldo.
-- Melakukan pendaftaran dan pembatalan kelas.
-- Memeriksa saldo dan kapasitas kelas.
-- Mengatur antrean ketika kelas penuh.
-- Memeriksa prasyarat kelas.
-- Mencatat nilai, nilai praktikum, dan kehadiran.
-- Menentukan kelulusan dan mempromosikan peserta dari antrean.
-
-**Konsep OOP:** Abstract class `Kelas`, inheritance, interface `Bersertifikat`, dan relasi antarkelas.
-
-## 10. Gudang Pendingin
-
-**Folder:** `SOAL 2/Soal10_GudangPendingin/`
-
-**Gambaran Soal:**
-
-Buat sistem pengelolaan gudang pendingin untuk menyimpan barang beku dan barang segar, memantau kapasitas rak, masa kedaluwarsa, serta biaya penyimpanan.
-
-**Kebutuhan Program:**
-- Mengelola rak penyimpanan beku dan segar.
-- Menyimpan data barang, berat, dan tanggal kedaluwarsa.
-- Memeriksa kapasitas rak sebelum barang masuk.
-- Memeriksa barang yang sudah kedaluwarsa.
-- Mengeluarkan barang berdasarkan kebutuhan jumlah berat.
-- Memprioritaskan barang dengan tanggal kedaluwarsa lebih awal.
-- Menghitung biaya penyimpanan dan pendapatan.
-- Menampilkan laporan kapasitas rak.
-
-**Konsep OOP:** Abstract class `Barang`, inheritance, interface `Diperiksa`, dan polymorphism.
+</details>
 
 ---
 
-## 📂 Struktur Folder Repository
+## 📂 Struktur Folder
+
+<details>
+<summary><b>Klik untuk melihat struktur</b></summary>
+
+<br />
 
 ```text
 KUMPULAN-SOAL-OOP/
@@ -460,53 +163,46 @@ KUMPULAN-SOAL-OOP/
 └── README.md
 ```
 
-## ▶️ Cara Menjalankan Program
+</details>
 
-### 1. Persiapan
+## ▶️ Cara Menjalankan
 
-Pastikan Java JDK sudah terpasang. Periksa melalui terminal:
+**1. Pastikan JDK sudah terpasang**
 
 ```bash
 java -version
 javac -version
 ```
 
-### 2. Buka Folder Studi Kasus
+**2. Masuk ke folder studi kasus**
 
-Pilih salah satu folder, misalnya:
-
-```text
-SOAL 1/Studi01_Akademik/
+```bash
+cd "SOAL 1/Studi01_Akademik"
 ```
 
-### 3. Kompilasi File Java
-
-Buka terminal pada folder tersebut, kemudian jalankan:
+**3. Kompilasi dan jalankan**
 
 ```bash
 javac *.java
-```
-
-### 4. Jalankan Program
-
-```bash
 java Main
 ```
 
-Setiap studi kasus dijalankan secara terpisah melalui class `Main` masing-masing.
+> [!TIP]
+> Setiap studi kasus adalah program terpisah. Ulangi langkah 2 dan 3 di folder lain untuk menjalankan studi kasus lainnya.
 
 ## 📝 Catatan
 
-- Program dibuat menggunakan Java dan berbasis terminal/console.
-- Setiap studi kasus merupakan program terpisah.
-- Data awal pada beberapa program sudah disediakan langsung di dalam kode untuk keperluan simulasi.
-- Deskripsi studi kasus pada README ini disusun berdasarkan fitur yang ditemukan pada source code.
-- Untuk melihat detail implementasi, buka folder studi kasus dan pelajari file `.java` di dalamnya.
+- Program berbasis terminal dan dibuat dengan Java.
+- Beberapa program sudah menyediakan data awal di dalam kode untuk keperluan simulasi.
+- Deskripsi studi kasus disusun berdasarkan fitur yang ada pada source code.
+- Untuk detail implementasi, buka folder studi kasus dan pelajari file `.java` di dalamnya.
 
 ---
 
-**Language:** Java  
-**Subject:** Object-Oriented Programming (OOP)  
-**Total Projects:** 20 Study Cases
+<div align="center">
 
-*Learn the concepts, understand the logic, and practice through code.*
+**Subject:** Object-Oriented Programming &nbsp;|&nbsp; **Language:** Java &nbsp;|&nbsp; **Total:** 20 Study Cases
+
+☕ *Made with Java and a lot of practice.*
+
+</div>
